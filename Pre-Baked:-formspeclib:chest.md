@@ -4,8 +4,8 @@ This pre-baked inventory allows you to easily create chests. If `x` and `y` are 
 
 ## Parameters:
 
-- `x`: The `x` (from the left) position of the inventory.
-- `y`: The `y` (from the top) position of the inventory.
+- `x` *(optional)*: The `x` (from the left) position of the inventory.
+- `y` *(optional)*: The `y` (from the top) position of the inventory.
 - `width` *(optional)*: The width of the node's inventory. Default: `8`.
 - `height` *(optional)*: The height of the node's inventory. Default: `4`.
 
