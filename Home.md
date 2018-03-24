@@ -26,11 +26,11 @@ If you are using a LuaController, [touchscreen][touchscreen], or any other sandb
 
 - [Creating a formspeclib object](Creating-a-formspec-object)
 
-[button]: Object:-button
-[combobox]: Object:-combobox
-[image]: Object:-image
-[inventory]: Object:-inventory
-[text]: Object:-text
-[textbox]: Object:-textbox
+[button]: ./Object:-button
+[combobox]: ./Object:-combobox
+[image]: ./Object:-image
+[inventory]: ./Object:-inventory
+[text]: ./Object:-text
+[textbox]: ./Object:-textbox
 
 [touchscreen]: https://github.com/rdococ/formspeclib_touchscreen
