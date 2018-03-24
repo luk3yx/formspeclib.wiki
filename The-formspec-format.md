@@ -19,17 +19,17 @@ A hello world formspec is as follows:
 }
 ~~~
 
-The following types of formspec exist:
+The following formspec objects exist:
 
-| formspeclib type | Minetest formspec type(s) |
-| ---------------- | ------------------------- |
-| text             | label, vertlabel          |
-| image            | image                     |
-| button           | button, image_button, button_exit, item_image_button, image_button_exit |
-| textbox          | field, pwdfield, textarea |
-| combobox         | textlist, dropdown        |
-| inventory        | list                      |
+| formspeclib object | Minetest formspec type(s) |
+| ------------------ | ------------------------- |
+| text               | label, vertlabel          |
+| image              | image                     |
+| button             | button, image_button, button_exit, item_image_button, image_button_exit |
+| textbox            | field, pwdfield, textarea |
+| combobox           | textlist, dropdown        |
+| inventory          | list                      |
 
-When rendered, the best fitting formspec type is chosen and applied (for
+When rendered, the best fitting formspec object is chosen and applied (for
 example, if you create a `combobox`, specifying the height will create a
 `textlist`, while omitting it creates a `dropdown`).
