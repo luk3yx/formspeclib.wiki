@@ -1,4 +1,4 @@
-# The pre-baked `formspeclib:chests`
+# The pre-baked `formspeclib:chest`
 
 This pre-baked inventory allows you to easily create chests. If `x` and `y` are not set, the formspec will set a `width` and `height` for you.
 
