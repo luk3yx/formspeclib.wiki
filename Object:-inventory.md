@@ -16,6 +16,7 @@ This object allows you to add an inventory to your formspec.
   - `detached:<name>`: The detached inventory `<name>`. Not allowed in safe mode.
 - `name` *(optional)*: The name of the inventory. Default: `main`.
 - `start_at` *(optional)*: The position to start at. If this is 3, the first three inventory items will be hidden.
+- `shift_click` *(optional)*: If set, you can Shift+Click items in this inventory to move them to other shift_click inventories.
 
 ## Example
 
@@ -29,5 +30,6 @@ This object allows you to add an inventory to your formspec.
     location = "current_player",
     name = "main",
     start_at = 0,
+    shift_click = true,
 },
 ~~~
